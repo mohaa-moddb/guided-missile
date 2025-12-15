@@ -1,0 +1,37 @@
+
+main:
+
+// set scoreboard messages
+setcvar "g_obj_alliedtext1" "V2 Rocket Facility"
+setcvar "g_obj_alliedtext2" ""
+setcvar "g_obj_alliedtext3" ""
+setcvar "g_obj_axistext1" ""
+setcvar "g_obj_axistext2" ""
+setcvar "g_obj_axistext3" ""
+
+setcvar "g_scoreboardpic" "objdm2"
+
+
+
+
+	level waittill prespawn
+
+
+exec guidedmissile/spawntrigger.scr ( -1520.35 501.46 -459.88 ) //allies
+exec guidedmissile/spawntrigger.scr ( 2407.83 1478.74 -763.88 ) //axis
+
+
+
+	exec global/dmprecache.scr
+
+	
+	level.script = maps/obj/obj_team2.scr
+
+
+
+
+	level waittill spawn
+
+
+
+end

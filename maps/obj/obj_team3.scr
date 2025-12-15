@@ -1,0 +1,29 @@
+
+main:
+
+setcvar "g_obj_alliedtext1" "Omaha Beach"
+setcvar "g_obj_alliedtext2" ""
+setcvar "g_obj_alliedtext3" ""
+setcvar "g_obj_axistext1" ""
+setcvar "g_obj_axistext2" ""
+setcvar "g_obj_axistext3" ""
+
+	setcvar "g_scoreboardpic" "objdm5"
+
+
+	waittill prespawn
+
+
+
+
+	exec global/dog.scr ( 2467.13 -210.87 -571.74 )
+
+	exec guidedmissile/spawntrigger.scr ( 495.05 602.33 343.76 ) //axis
+	exec guidedmissile/spawntrigger.scr ( 1155.41 -4438.90 -463.20 ) //allies
+
+	exec global/dmprecache.scr
+
+	
+
+end
+

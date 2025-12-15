@@ -1,0 +1,30 @@
+
+
+main:
+
+setcvar "g_obj_alliedtext1" "M2L2C"
+setcvar "g_obj_alliedtext2" ""
+setcvar "g_obj_alliedtext3" ""
+setcvar "g_obj_axistext1" ""
+setcvar "g_obj_axistext2" ""
+setcvar "g_obj_axistext3" ""
+
+setcvar "g_scoreboardpic" "m2l2c"
+
+
+exec guidedmissile/spawntrigger.scr ( -982 -6488 -447 ) //allies
+exec guidedmissile/spawntrigger.scr ( 2800 -6508 -511 ) //axis
+
+
+exec global/DMprecache.scr
+
+
+
+level.script = maps/m2l2a.scr
+
+
+level waittill spawn
+
+
+
+end

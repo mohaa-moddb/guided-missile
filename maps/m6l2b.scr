@@ -1,0 +1,35 @@
+
+
+main:
+
+setcvar "g_obj_alliedtext1" "M6L2B"
+setcvar "g_obj_alliedtext2" ""
+setcvar "g_obj_alliedtext3" ""
+setcvar "g_obj_axistext1" ""
+setcvar "g_obj_axistext2" ""
+setcvar "g_obj_axistext3" ""
+
+setcvar "g_scoreboardpic" "m6l2b"
+
+
+
+level waitTill prespawn
+
+
+exec guidedmissile/spawntrigger.scr ( -441 -5094 138 ) //allies
+exec guidedmissile/spawntrigger.scr ( 4194 6871 -31 ) //axis
+
+exec global/DMprecache.scr
+
+
+	level.script = maps/m6l2b.scr
+
+
+level waittill spawn
+
+end
+
+
+
+
+

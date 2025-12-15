@@ -1,0 +1,35 @@
+
+main:
+// set scoreboard messages
+setcvar "g_obj_alliedtext1" ""
+setcvar "g_obj_alliedtext2" ""
+setcvar "g_obj_alliedtext3" ""
+setcvar "g_obj_axistext1" ""
+setcvar "g_obj_axistext2" ""
+setcvar "g_obj_axistext3" ""
+
+setcvar "g_scoreboardpic" "mohdm1"
+
+
+
+
+	level waitTill prespawn
+
+
+
+exec guidedmissile/spawntrigger.scr ( -423.16 2384.87 384.13 ) //axis
+exec guidedmissile/spawntrigger.scr ( 368.54 -496.30 16.13 ) //allies
+
+
+	//*** Precache Dm Stuff
+	exec global/DMprecache.scr
+
+	
+	level.script = maps/dm/mohdm1.scr
+
+
+
+
+  waittill spawn
+
+end
